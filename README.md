@@ -1,70 +1,78 @@
-# Getting Started with Create React App
+# Elegant React To Do App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[Live Demo](https://todo-app-kimberly.vercel.app)
 
-## Available Scripts
+An elegant, professional, and interactive To Do App built with React. Includes a splash screen, modern UI, and task management features designed to impress recruiters and provide a smooth user experience.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+1. **Splash Screen with Logo**
+   - Shows the app logo and title on load for 1.5 seconds
+   - Creates a polished first impression
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+2. **Add Tasks**
+   - Users can type a task and press Enter or click "Add" to add it to the list
+   - Tasks are stored in the app state
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3. **Delete Tasks**
+   - Each task has a delete button for removing it
+   - Helps users keep their list clean
 
-### `npm test`
+4. **Toggle Task Completion**
+   - Clicking a task marks it complete (line-through + opacity)
+   - Clicking again toggles it back to active
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+5. **Local Storage Persistence**
+   - Tasks are saved in the browser so they remain after reloads
 
-### `npm run build`
+6. **Empty State Message**
+   - Displays “No tasks yet. Add your first task!” when the list is empty
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+7. **Task Counter**
+   - Shows the number of active tasks remaining
+   - Provides instant feedback to users
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+8. **Keyboard Support**
+   - Pressing Enter adds a new task for fast input
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+9. **Elegant UI/UX**
+   - Modern splash screen with logo
+   - Gradient backgrounds, translucent task cards, hover effects
+   - Rounded buttons and polished font styles
+   - Designed to be visually appealing and professional
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- **React** for front-end interface
+- **JavaScript / JSX** for functionality
+- **CSS / CSS Modules** for styling
+- **LocalStorage** for data persistence
+- **Vercel** for live deployment
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## How it Works
 
-## Learn More
+1. The **splash screen** loads first with the app logo.  
+2. The app loads tasks from **LocalStorage**.  
+3. Users can **add, toggle, and delete tasks**, with real-time updates.  
+4. **Counter and empty state messages** provide feedback.  
+5. **Polished CSS** ensures a modern, professional appearance.  
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Deployment
 
-### Code Splitting
+- The app is live at: [https://todo-app-kimberly.vercel.app](https://todo-app-kimberly.vercel.app)  
+- Built with React and deployed via Vercel  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## How to Run Locally
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. Clone the repo:
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+git clone https://github.com/KimberlyNjoki/todo_app.git
